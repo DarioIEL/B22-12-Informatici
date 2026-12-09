@@ -202,3 +202,28 @@ Con l'uso delle parentesi angolari `>` e `>>` posso creare al volo dei file con 
 **Esempio** `echo "Ciao Mondo" > saluto.txt` crea un file con la riga 'Ciao Mondo' all'interno
 
 **Esempio** `echo "Ciao studente >> saluto.txt` aggiunge una riga di testo senza cancellare il contenuto precedente
+
+## Archivio e Compressione
+**Archivio**: Combinare più file in un unico file. Serve per facilitare la trasmissione e per eliminare file multipli.
+**Compressione**: Rende i file più piccoli comprimendoli secondo un algoritmo matematico.
+Attenzione: posso sempre archiviare e poi comprime, un po' come succede con i file .zip
+
+
+### Compressione
+Gli algoritmi di compressione si dividono in due famiglie:
+- Lossy: vengono rimosse informazioni
+- Lossless: non vengono rimosse informazioni dal file. IL formato è più simile all'originale
+
+Con linux abbiamo una serie di tools per riuscire a comprimere un file: 
+
+#### GZip
+Questo è un primo strumento di compressione. Usa l'algoritmo Lempei-Ziv
+`gzip nomeFile` : per comprimere un file uso il seguente comando 
+`gunzip nomeFile`: per decomprimere un file
+`gzip -l nomeFile.gz` per verificare il rapporto di compressione e il peso prima e dopo
+
+#### Altri algoritmi di compressione
+Funzionano allo stesso modo di `gzip`ma usano algoritmi diversi
+`bzip` usa l'algoritmo Burrows-Wheeler
+`xz` usa l'algoritmo Lempel-Ziv-Markov
+`bzip2` versione 2 del primo bzip
